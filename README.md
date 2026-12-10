@@ -1,4 +1,4 @@
-# Student Tools (studentkit.netlify.app)
+# Student Tools (toolvanta-studentkit.netlify.app)
 
 Student Tools is a set of guided calculators and practice tools for school, college and university students: CGPA and percentage, merit aggregates for MDCAT and ECAT, IELTS and PTE scores, attendance, typing tests and study planners. It is built first for students in Pakistan, who deal with board marks, HEC rules and entry tests, and then for students anywhere who need grades and plans. This README is the build prompt: an AI agent handed only this file must be able to build the whole site to a high standard.
 
@@ -7,9 +7,9 @@ Student Tools is a set of guided calculators and practice tools for school, coll
 | Item | Value |
 |---|---|
 | Folder | `.` (repo root) |
-| Live URL | https://studentkit.netlify.app |
+| Live URL | https://toolvanta-studentkit.netlify.app |
 | Category | F. Everyday, Student & Urdu |
-| Sister projects | Everyday Calculators (dailycalc.netlify.app), Urdu Tools (urdukit.netlify.app), Travel and Umrah (tripkit.netlify.app) |
+| Sister projects | Everyday Calculators (toolvanta-dailycalc.netlify.app), Urdu Tools (urdukit.netlify.app), Travel and Umrah (toolvanta-tripkit.netlify.app) |
 | Local dev port | 4190 (`npm run dev`, http://localhost:4190) |
 | Tools ready | 0 of 15 finished, 15 coming soon (the live site shows a coming-soon page) |
 | Audience 1: university students | BS and MS students at Pakistani public and private universities who need their CGPA under their own university's scale, the percentage equivalent for a job form, and how many classes they can still miss before the 75% attendance rule bites. |
@@ -20,7 +20,7 @@ Student Tools is a set of guided calculators and practice tools for school, coll
 
 ## 2. Prompt for the AI agent
 
-You are building Student Tools, a static Next.js site at studentkit.netlify.app with 15 tools for students: grade and percentage calculators, admission merit calculators, IELTS and PTE score tools, three typing tools and two study planners. Nothing is built yet beyond placeholder pages. Your job is to build all 15 tools, give the site its own identity, ship it in eleven languages and make every page rank.
+You are building Student Tools, a static Next.js site at toolvanta-studentkit.netlify.app with 15 tools for students: grade and percentage calculators, admission merit calculators, IELTS and PTE score tools, three typing tools and two study planners. Nothing is built yet beyond placeholder pages. Your job is to build all 15 tools, give the site its own identity, ship it in eleven languages and make every page rank.
 
 Your users are students under pressure. An MBBS hopeful in Faisalabad on results night, entering matric and FSc marks and an expected MDCAT score to see whether a target college is realistic. A BS student in Peshawar who needs a percentage for a job application that demands "at least 60%". A nurse in Lahore with three IELTS attempts. A parent sitting with a seven year old at a laptop. Most are on phones, many on a shared family device, and many search in Urdu or Roman Urdu.
 
@@ -748,4 +748,4 @@ Lengths counted in characters, shown in brackets.
 - [ ] Lighthouse 95+ in all categories on home and three tool routes.
 - [ ] About, contact, privacy, cookie policy, terms, disclaimer and sponsors pages live; sponsor list on every tool page.
 - [ ] Two blog posts published with verified facts.
-- [ ] Deployed to https://studentkit.netlify.app and checked by hand on a phone.
+- [ ] Deployed to https://toolvanta-studentkit.netlify.app and checked by hand on a phone.

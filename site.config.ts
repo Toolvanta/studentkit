@@ -6,7 +6,7 @@ export const site: SiteConfig = {
   name: "Student Tools",
   tagline: "Free Student Tools tools that run in your browser",
   description: "Student Tools for school, college and university students: CGPA calculator per university, Marks to percentage calculator, IELTS band score calculator, PTE score calculator, Urdu typing speed test, Attendance percentage calculator, Grade needed calculator, Physics unit converter for students, Entry test countdown, Government typing test, Kids' typing practice, MDCAT/ECAT merit calculator, GPA to percentage converter (HEC), Exam countdown and revision planner, Study timetable generator. Free tools that run in your browser — your files never leave your device.",
-  url: "https://studentkit.netlify.app",
+  url: "https://toolvanta-studentkit.netlify.app",
   theme: { accent: "#ea7b92" },
   tools: [
     { slug: "", name: "CGPA calculator per university", description: "CGPA calculator per university — Each university's grading. Free, private and works in your browser; nothing is uploaded." },
